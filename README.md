@@ -1,27 +1,39 @@
-# CmpDeepDive
+# 📊 Angular Dashboard
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.0.0-next.2.
+An **Angular Dashboard** built to explore and practice core Angular concepts.  
+It features a **simulated server signal**, a **chart**, and a **form**, providing a hands-on experience with components, templates, and dynamic data binding.
 
-## Development server
+---
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+## 📝 Project Overview
 
-## Code scaffolding
+- Simulates a **server signal** using dynamic variable assignments (not connected to a real server)  
+- Includes a **chart** to visualize data dynamically  
+- Contains a **form** with:
+  - Title input  
+  - Request text area  
+- Buttons are included for UI purposes only and do not implement any backend functionality  
+- Designed for **deep diving into Angular concepts** like components, templates, and data binding  
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+---
 
-## Build
+## 🚀 Features
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+- Dynamic server signal simulation  
+- Interactive chart (placeholder data)  
+- Form with title and request text area  
+- Component-based Angular architecture  
+- CSS styling for responsive and clean UI  
 
-## Running unit tests
+---
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+## 🧰 Tech Stack
 
-## Running end-to-end tests
+| Technology | Purpose |
+|------------|---------|
+| Angular    | Frontend framework |
+| TypeScript | Application logic |
+| HTML5      | UI structure |
+| CSS3       | Styling and layout |
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
 
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
