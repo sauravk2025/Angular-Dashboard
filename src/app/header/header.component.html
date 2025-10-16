@@ -1,0 +1,26 @@
+<header>
+  <div id="logo">
+    <img src="logo.png" alt="Website logo, a server" />
+  </div>
+
+  <nav>
+    <ul>
+      <li>
+        <a href="/">Home</a>
+      </li>
+      <li>
+        <a href="/">Management</a>
+      </li>
+      <li>
+        <button appButton> 
+          Logout 
+          <span class="icon">  <!-- if we put [ Logout → ] in a single line ngcontent cannot identify the difference as the animation  as the animation is specified only to icon and not the text -->
+            → <!--value is passed to ng content-->
+          </span>
+        <!--Another alternative is given below-->
+          <!-- <span ngProjectAs="icon"> → </span> -->
+      </button>
+      </li>
+    </ul>
+  </nav>
+</header>

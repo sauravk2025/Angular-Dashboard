@@ -1,0 +1,7 @@
+
+<label>{{labelText()}}</label>
+<ng-content select="input, textarea"/> <!--I can specify the selectors which could occupy this ngcontent-->
+
+
+
+<!--Angular does not care about which HTML content eventually end up in yout template using ngcontent .It only sees what is readilly available-- hence selecting the input textare and applying them styles will not work as they are not currenlty present here-->
