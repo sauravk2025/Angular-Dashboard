@@ -1,3 +1,16 @@
+<div>
+    <ul>
+        @for(t of ticketArr ; track t.id)
+        {
+            <app-ticket [data]= "t"  (markId)="onComplete($event)"/>  <!--  - {{$first}}  or - {{$count}}  -->
+        }
+        @empty {
+            <p>No tickets available</p>
+        }
+    </ul>
+</div>
 
-<app-raise-ticket></app-raise-ticket>
+
+
+<app-raise-ticket (raiseTicketObj)="onAdd($event)"></app-raise-ticket>
 
